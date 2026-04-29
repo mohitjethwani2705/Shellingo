@@ -1,6 +1,6 @@
-# **GenShell_Application**
+# **Shellingo**
 
-GenShell is a Python project that utilizes generative AI to generate OS commands and database queries based on the input provided. It generates as well as runs the commands to show the desired output.
+Shellingo is a Python project that utilizes generative AI to generate OS commands and database queries based on the input provided. It generates as well as runs the commands to show the desired output.
 
 ## Overview
 
@@ -15,13 +15,7 @@ This project aims to assist users in generating OS commands and database queries
 
 ## Installation
 
-1. Clone this repository:
-
-    ```
-    git clone https://github.com/VarunProhit/genShell_Application.git
-    ```
-
-2. Install the required dependencies:
+1. Install the required dependencies:
 
     ```
     pip install -r requirements.txt

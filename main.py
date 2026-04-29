@@ -20,7 +20,7 @@ class MyCLI(cmd.Cmd):
 
     def do_hello(self, line):
         """Print a greeting."""
-        print("Hello, Welcome to GenShell: A AI Based Terminal")
+        print("Hello, Welcome to Shellingo: A AI Based Terminal")
     
     def do_os_command(self, line):
         """Run an OS command."""
@@ -74,7 +74,7 @@ class MyCLI(cmd.Cmd):
     
     def do_quit(self, line):
         """Exit the CLI."""
-        print("Thanks for using GenShell")
+        print("Thanks for using Shellingo")
         print(Fore.CYAN+"\nExiting the CLI.")
         return True
 
